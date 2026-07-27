@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:second_project/views/description.dart';
 import 'package:second_project/views/home_page.dart';
+import 'package:second_project/views/product_list.dart';
 
 void main() {
   runApp(const MyApp());
@@ -26,6 +27,7 @@ class MyApp extends StatelessWidget {
       routes: {
         '/':(context) => HomePage(),
         '/description':(context) => Description(),
+        '/productList':(context) => ProductList(),
       },
     );
   }

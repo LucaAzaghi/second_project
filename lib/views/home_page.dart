@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:second_project/views/product_list.dart';
 
 class HomePage extends StatefulWidget {
   const HomePage({super.key});
@@ -21,10 +20,7 @@ class _HomePageState extends State<HomePage> {
             children: [
               ElevatedButton(
                 onPressed: () {
-                  Navigator.push(
-                    context,
-                    MaterialPageRoute(builder: (context) => ProductList()),
-                  );
+                  Navigator.pushNamed(context, '/productList');
                 },
                 child: Container(
                   width: size.width * 0.7,
